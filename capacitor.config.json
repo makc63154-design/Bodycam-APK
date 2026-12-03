@@ -1,0 +1,8 @@
+{
+  "appId": "com.bodycam.nightshift",
+  "appName": "Bodycam",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
